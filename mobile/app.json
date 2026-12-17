@@ -8,9 +8,9 @@
     "scheme": "trucker",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "bundleIdentifier": "com.karwasze.trucker",
+      "bundleIdentifier": "fun.jakub.trucker",
       "buildNumber": "1",
-      "appleTeamId": "F29PEPYEQE",
+      "appleTeamId": "758WN4UBF3",
       "supportsTablet": false
     },
     "android": {
